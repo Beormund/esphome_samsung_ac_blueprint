@@ -1,12 +1,12 @@
 blueprint:
-  name: Samsung AC Error Notification
+  name: Samsung Heat Pump Error Notification
   description: >
-    This blueprint monitors a selected sensor for specific error codes from Samsung AC units and sends notifications to a chosen device with a detailed error message.
+    This blueprint monitors a selected sensor for specific error codes from Samsung heat pump units and sends notifications to a chosen device with a detailed error message.
   domain: automation
   input:
     sensor_entity:
       name: Error Code Sensor
-      description: The sensor that monitors the AC error codes.
+      description: The sensor that monitors the heat pump error codes.
       selector:
         entity:
           domain: sensor
